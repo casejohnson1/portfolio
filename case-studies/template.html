@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!--
+  CASE STUDY TEMPLATE
+  1. Duplicate this file, rename it (e.g. hustle-app-store-strategy.html)
+  2. Replace every [BRACKET] placeholder
+  3. Delete the .fillnote class from any span once you've filled it in
+  4. Add a row to the exhibit-list in index.html
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[Case Study Title] — Case Johnson</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="../index.html" class="nav-mark">CASE JOHNSON <span>/ 01</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#work">Work</a></li>
+      <li><a href="../certifications.html">Certifications</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="case-hero">
+  <div class="wrap">
+    <a href="../index.html#work" class="back-link">← All case files</a>
+    <span class="exhibit-num">CF — 00X</span>
+    <h1>[Case Study Title]</h1>
+
+    <div class="case-meta-strip">
+      <div><div class="label">Timeframe</div><div class="value fillnote">[Timeframe]</div></div>
+      <div><div class="label">Role</div><div class="value fillnote">[Your role]</div></div>
+      <div><div class="label">Stack</div><div class="value fillnote">[Tools used]</div></div>
+      <div><div class="label">Status</div><div class="value fillnote">[Live / In progress / Shipped]</div></div>
+    </div>
+  </div>
+</header>
+
+<main class="case-body">
+  <div class="wrap">
+
+    <div class="case-block">
+      <div><div class="block-num">01</div><h2>The Problem</h2></div>
+      <div class="case-block-body">
+        <p class="fillnote">[What problem existed. Who felt it. Why it was worth solving.]</p>
+      </div>
+    </div>
+
+    <div class="case-block">
+      <div><div class="block-num">02</div><h2>The Approach</h2></div>
+      <div class="case-block-body">
+        <p class="fillnote">[How you thought about solving it. What you considered and ruled out.]</p>
+      </div>
+    </div>
+
+    <div class="case-block">
+      <div><div class="block-num">03</div><h2>The Build</h2></div>
+      <div class="case-block-body">
+        <p class="fillnote">[What it does, in one line. Then a demo.]</p>
+        <div class="video-frame">
+          <span class="fillnote">[Embed a YouTube iframe or self-hosted video here]</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-block">
+      <div><div class="block-num">04</div><h2>The Results</h2></div>
+      <div class="case-block-body">
+        <div class="results-list">
+          <div class="result-row"><div class="num fillnote">[X]</div><div class="cap fillnote">[Metric label]</div></div>
+          <div class="result-row"><div class="num fillnote">[X]</div><div class="cap fillnote">[Metric label]</div></div>
+          <div class="result-row"><div class="num fillnote">[X]</div><div class="cap fillnote">[Metric label]</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-block">
+      <div><div class="block-num">05</div><h2>Why I Built It</h2></div>
+      <div class="case-block-body">
+        <p class="fillnote">[The real, honest motivation. This is what recruiters remember.]</p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<section class="contact-section" id="contact">
+  <div class="wrap">
+    <span class="eyebrow signal">Next case file</span>
+    <h2 style="margin-top:10px;">Want to see how I approach a different kind of problem?</h2>
+    <div class="contact-links" style="margin-top:24px;">
+      <a href="../index.html#work">Back to all case files</a>
+      <a href="../index.html#contact">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap" style="display:flex; justify-content:space-between; width:100%;">
+    <span>© <span id="year"></span> Case Johnson</span>
+    <span>casemjohnson.com</span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
